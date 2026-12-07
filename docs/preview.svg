@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="28" fill="#0b0d12"/>
+  <circle cx="92" cy="74" r="34" fill="#151b27"/>
+  <circle cx="556" cy="220" r="46" fill="#151b27"/>
+  <g fill="#dcecff">
+    <circle cx="150" cy="92" r="1.4" opacity=".7"/>
+    <circle cx="214" cy="148" r="1.1" opacity=".55"/>
+    <circle cx="278" cy="82" r="1.6" opacity=".8"/>
+    <circle cx="342" cy="142" r="1.2" opacity=".6"/>
+    <circle cx="406" cy="96" r="1.5" opacity=".75"/>
+    <circle cx="454" cy="154" r="1.1" opacity=".5"/>
+    <circle cx="184" cy="188" r="1" opacity=".45"/>
+    <circle cx="374" cy="194" r="1.3" opacity=".65"/>
+    <circle cx="520" cy="104" r="1.4" opacity=".7"/>
+    <circle cx="246" cy="178" r="1.1" opacity=".5"/>
+    <circle cx="318" cy="72" r="1.2" opacity=".6"/>
+    <circle cx="430" cy="184" r="1.4" opacity=".68"/>
+  </g>
+  <path d="M96 160 C118 150 132 166 154 158 C176 150 190 164 212 157 C234 150 250 163 272 156 C294 149 310 162 332 155 C354 148 370 161 392 154 C414 147 430 160 452 153 C474 146 490 158 512 151 C524 148 532 151 544 156 L544 174 L96 174 Z" fill="#eef7ff"/>
+  <path d="M96 160 C118 150 132 166 154 158 C176 150 190 164 212 157 C234 150 250 163 272 156 C294 149 310 162 332 155 C354 148 370 161 392 154 C414 147 430 160 452 153 C474 146 490 158 512 151 C524 148 532 151 544 156" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="96" y="164" width="448" height="104" rx="24" fill="#15151a" stroke="#343b4a" stroke-width="1.5"/>
+  <rect x="112" y="184" width="250" height="10" rx="5" fill="#5b6577"/>
+  <rect x="112" y="204" width="188" height="10" rx="5" fill="#343b4a"/>
+  <rect x="112" y="238" width="34" height="30" rx="15" fill="#202838"/>
+  <rect x="156" y="246" width="82" height="12" rx="6" fill="#292f3d"/>
+  <circle cx="504" cy="250" r="16" fill="#5b8def"/>
+  <path d="M504 243v14M499 247l10 6M499 253l10-6" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="none" stroke="#9fc4ff" stroke-linecap="round" opacity=".55">
+    <path d="M112 268 L136 244 M120 260 L112 250 M128 252 L142 250 M136 244 L150 242" stroke-width="1"/>
+    <path d="M520 180 L544 204 M528 188 L538 180 M536 196 L548 198" stroke-width="1"/>
+  </g>
+  <g fill="#9fc4ff" opacity=".35">
+    <circle cx="118" cy="252" r="1"/>
+    <circle cx="132" cy="238" r="1.2"/>
+    <circle cx="146" cy="246" r=".9"/>
+    <circle cx="528" cy="196" r="1"/>
+    <circle cx="540" cy="210" r="1.1"/>
+  </g>
+</svg>

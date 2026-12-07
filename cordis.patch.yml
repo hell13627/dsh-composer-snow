@@ -1,0 +1,4 @@
+- insert:
+    - id: composer-snow
+      name: 'dsh-composer-snow'
+      config: {}
