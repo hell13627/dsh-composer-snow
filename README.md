@@ -39,7 +39,17 @@ dsh plugin add https://github.com/hell13627/dsh-composer-snow
 
 ### 季节窗口
 
-与参考效果一致，插件在 **2026 年 12 月** 和 **2027 年 1 月 1 日** 启用。其他日期不会显示飘雪。
+默认与参考效果一致，插件在 **2026 年 12 月** 和 **2027 年 1 月 1 日** 启用。可在插件详情页关闭“仅在季节窗口启用”，让特效全年显示。
+
+### 设置
+
+插件详情页提供三个简约选项，修改后自动保存：
+
+- **仅在季节窗口启用**：默认开启
+- **对话区域背景**：默认 `#070708`
+- **侧栏与顶栏背景**：默认 `#111114`
+
+默认设置与当前效果一致。
 
 ### 开关
 
@@ -94,7 +104,17 @@ dsh plugin add https://github.com/hell13627/dsh-composer-snow
 
 ### Seasonal window
 
-The effect is active during **December 2026** and on **January 1, 2027**, matching the reference behavior.
+By default, the effect is active during **December 2026** and on **January 1, 2027**, matching the reference behavior. Turn off **Seasonal window only** on the plugin detail page to keep it enabled all year.
+
+### Settings
+
+The plugin detail page includes three minimal controls with automatic saving:
+
+- **Seasonal window only**: enabled by default
+- **Conversation background**: defaults to `#070708`
+- **Sidebar and top bar**: defaults to `#111114`
+
+The defaults match the current appearance.
 
 ### Toggle
 

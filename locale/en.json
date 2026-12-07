@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Composer snow",
-    "description": "Recreates Antigravity's seasonal composer effect: snow accumulates on a drift above the input, typing kicks up snow puffs, and frost grows in the upper-right and lower-left corners. Active during December 2026 and January 1, 2027. Disable it in Plugins > Composer snow.",
+    "description": "Recreates Antigravity's seasonal composer effect with snowdrift, typing snow puffs, and frost. The plugin detail page includes a seasonal-window switch and two minimal color controls for the conversation background and the sidebar/top bar. Defaults match the reference appearance.",
     "detail": "docs/DETAIL.md"
   }
 }
