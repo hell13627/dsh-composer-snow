@@ -1439,12 +1439,18 @@ function createSnowRenderer({
       )
     }
 
+    function ComposerSnowDetailStyle({ subject }) {
+      if (subject?.kind !== 'bundle' || subject.pkg.name !== PACKAGE_NAME) return null
+      return h('style', null, `[data-plugin-detail=${JSON.stringify(PACKAGE_NAME)}] [data-plugin-rows] { display: none !important; }`)
+    }
+
     return {
       inject: ['slots', 'locale', 'configForms'],
       apply(ctx) {
         ctx.effect(() => ctx.locale.register(NS, {
           en: {
             seasonalOnly: 'Seasonal window only',
+            settings: 'Settings',
             conversationBackground: 'Conversation background',
             navigationBackground: 'Sidebar and top bar',
             autoSave: 'Changes save automatically',
@@ -1452,17 +1458,28 @@ function createSnowRenderer({
           },
           zh: {
             seasonalOnly: '仅在季节窗口启用',
+            settings: '设置',
             conversationBackground: '对话区域背景',
             navigationBackground: '侧栏与顶栏',
             autoSave: '修改后自动保存',
             saveFailed: '保存失败，请重试。',
           },
         }), 'composer-snow: locale')
+        ctx.slots.inject('plugins.detail.section', () => ctx.slots.register({
+          name: 'plugins.detail.section',
+          id: 'composer-snow-detail-style',
+          order: 100,
+        }, ComposerSnowDetailStyle))
         ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({
           name: 'plugins.bundle.config',
           key: PACKAGE_NAME,
           locale: NS,
           inject: () => ({ configForm: ctx.configForms.get('composer-snow') }),
+        }, ComposerSnowConfig))
+        ctx.slots.inject('plugins.row.config', () => ctx.slots.register({
+          name: 'plugins.row.config',
+          key: `${PACKAGE_NAME}#composer-snow`,
+          locale: NS,
         }, ComposerSnowConfig))
         ctx.slots.inject('conversation.hero.frame', () => ctx.slots.register({
           name: 'conversation.hero.frame',
